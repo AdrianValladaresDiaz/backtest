@@ -1,0 +1,26 @@
+[project]
+name = "backtest"
+version = "0.1.0"
+description = "Tools and implementation to backtest algo trading strategies"
+authors = [
+    {name = "adri",email = "a.valladares.d@gmail.com"}
+]
+requires-python = ">=3.14,<4"
+dependencies = [
+    "alpaca-py (>=0.43.2,<0.44.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)",
+    "pytz (>=2025.2,<2026.0)"
+]
+
+[project.scripts]
+hi = "backtest.salut:hi"
+p = "backtest.salut:alpaprint"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "flake8 (>=7.3.0,<8.0.0)"
+]
